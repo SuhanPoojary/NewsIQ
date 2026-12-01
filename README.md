@@ -118,4 +118,3 @@ To develop an AI-powered news application while demonstrating REST API developme
 - Improved personalized recommendations
 
 ---
-Made By Legendary Duo Mr.Suhan Poojary & Ms.Ishjyot Kaur
